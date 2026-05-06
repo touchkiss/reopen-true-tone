@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import py_compile; py_compile.compile\\('/Users/liushiyou/Documents/js/reopen-true-tone/daemon.py', doraise=True\\)\")",
+      "Bash(/usr/bin/python3 -c \"from Cocoa import NSWorkspace; print\\(dir\\(NSWorkspace\\)\\)\")",
+      "Bash('~/.pyenv/versions/3.10.19/bin/python3' -c ' *)",
+      "Bash(python3 -c \"import py_compile; py_compile.compile\\('/Users/liushiyou/Documents/js/reopen-true-tone/daemon.py', doraise=True\\); print\\('✓ 语法通过'\\)\")"
+    ]
+  }
+}
